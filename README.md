@@ -1,3 +1,5 @@
+# LootFilter
+
 Open XML Package Editor Power Tool for Visual Studio
 =============
 This Power Tool is a Visual Studio add-in that provides an easy way to parse and edit Open Packaging Conventions files, including Word, Excel, PowerPoint and Visio documents. This Power Tool enables you to do the following tasks:
