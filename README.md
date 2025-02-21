@@ -1,4 +1,4 @@
-# LootFilter
+# DiveBar
 
 Open XML Package Editor Power Tool for Visual Studio
 =============
