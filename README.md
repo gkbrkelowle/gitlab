@@ -1,4 +1,4 @@
-# DiveBar
+# gitlab
 
 Open XML Package Editor Power Tool for Visual Studio
 =============
